@@ -1,10 +1,8 @@
-# Welcome to MCC's Data Science Curriculum Outline
+# Welcome to Matt's Data Science Curriculum Outline
 
 *"The no-bs version"*
 
-My curriculum assumes you know:
-1. How to use Linux Mint/Ubuntu. 
-2. How to install software and troubleshoot installations.
+My curriculum assumes you have a strong interest in learning.
 
 ## 1. Git & Github
 
